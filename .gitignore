@@ -59,8 +59,6 @@ Thumbs.db
 /.settings/
 /bin/
 
-# NetBeans
-
 
 # Local configuration files
 application-local.properties
