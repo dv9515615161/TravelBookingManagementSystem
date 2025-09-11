@@ -1,3 +1,4 @@
+//Travel.java
 package com.nt.entity;
 
 import jakarta.persistence.*;
@@ -6,8 +7,9 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 import lombok.NonNull;
 
-
-@Entity(name = "Travel")
+//Mysql Table
+@Entity
+@Table(name = "Travel")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -17,11 +19,11 @@ public class Travel {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(length = 100)
+    @Column
     @NonNull
     private String destination;
 
-    @Column(length = 100)
+    @Column
     @NonNull
     private String transportationMode;
 

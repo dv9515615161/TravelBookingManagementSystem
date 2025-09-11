@@ -5,6 +5,6 @@ import org.springframework.data.repository.CrudRepository;
 import org.springframework.stereotype.Repository;
 
 @Repository
-public interface ITravelRepository extends CrudRepository<Travel, Integer> {
+public interface ITravelRepository extends CrudRepository<Travel, Long> {
 
 }

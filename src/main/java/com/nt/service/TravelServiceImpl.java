@@ -6,27 +6,31 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.Optional;
+
 @Service
 public class TravelServiceImpl implements ITravelService {
     @Autowired
     private ITravelRepository repo;
+
     @Override
     public void addTravel(Travel travel) {
+        repo.save(travel);
 
     }
 
     @Override
     public Iterable<Travel> getAllTravels() {
-        return null;
+        return repo.findAll();
     }
 
     @Override
     public Optional<Travel> getTravelById(Long id) {
-        return Optional.empty();
+        return repo.findById(id);
     }
 
     @Override
     public void deleteTravelById(Long id) {
+        repo.deleteById(id);
 
     }
 
